@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Real-Time Polling App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="/socket.io/socket.io.js"></script>
+    <script type="module" src="./script.js"></script>
+</head>
+
+<body>
+
+    <!-- ═══ LOGIN / SIGNUP SCREEN ═══ -->
+    <div id="authScreen">
+        <div class="auth-card">
+            <h2 id="authTitle">🔐 Login</h2>
+
+            <input type="text"     id="authUsername" placeholder="Username" />
+            <input type="password" id="authPassword" placeholder="Password" />
+
+            <button id="authSubmitBtn">Login</button>
+
+            <p id="authMessage" class="auth-message"></p>
+
+            <p class="auth-toggle">
+                <span id="authToggleLink">Don't have an account? Sign up</span>
+            </p>
+        </div>
+    </div>
+
+    <!-- ═══ MAIN POLL APP (hidden until logged in) ═══ -->
+    <div id="appScreen" style="display:none;">
+
+        <h1>📊 Real-Time Polling App</h1>
+
+        <div class="username-box">
+            <span id="loggedInLabel">👤 </span>
+            <button id="logoutBtn">Logout</button>
+        </div>
+
+        <div class="container">
+            <div class="left-column">
+                <div class="poll-box">
+                    <h2>Create New Poll</h2>
+                    <form id="createPollForm">
+                        <input type="text" id="pollQuestion" placeholder="Enter your question..." required>
+                       <div id="optionsContainer">
+    <input type="text" name="option" placeholder="Option 1" required class="option">
+    <input type="text" name="option" placeholder="Option 2" required class="option">
+</div>
+<h1 class="error"></h1>
+
+<button type="button" id="autoFillTriviaBtn">✨ Get Random Trivia Question</button>
+<div style="display: flex; gap: 10px;">
+    <button type="button" id="addOption">➕ Add Option</button>
+    <button type="button" id="removeOption">❌ Remove Option</button>
+</div>
+<br>
+<button type="submit" id="create_Poll">✅ Create Poll</button>
+                    </form>
+                </div>
+
+                <div class="poll-box" id="pollForm" style="display:none;">
+                    <div id="pollQuestionDisplay"></div>
+                    <form id="voteForm">
+                        <div id="pollOptions"></div>
+                        <button type="submit" id="voteButton">🗳️ Vote</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="right-column">
+                <div class="poll-box">
+                    <canvas id="pollChart"></canvas>
+                </div>
+                <div class="poll-box">
+                    <button id="toggleUserVotes" style="margin-bottom:10px;">Show Votes</button>
+                    <div id="userVotes" style="display:none;"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text_box"></div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>

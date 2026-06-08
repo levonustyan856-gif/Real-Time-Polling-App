@@ -1,0 +1,222 @@
+[
+  {
+    "question": "Which programming language is known as the 'scripting language for the Web'?",
+    "correct_answer": "JavaScript",
+    "incorrect_answers": ["Python", "Java", "C++"]
+  },
+  {
+    "question": "What does CSS stand for?",
+    "correct_answer": "Cascading Style Sheets",
+    "incorrect_answers": ["Creative Style System", "Computer Style Sheets", "Complex Style Syntax"]
+  },
+  {
+    "question": "In Git, what command is used to save your local changes to a remote repository?",
+    "correct_answer": "git push",
+    "incorrect_answers": ["git pull", "git commit", "git clone"]
+  },
+  {
+    "question": "Which HTML tag is used to link a JavaScript file?",
+    "correct_answer": "<script>",
+    "incorrect_answers": ["<link>", "<js>", "<javascript>"]
+  },
+  {
+    "question": "What does HTML stand for?",
+    "correct_answer": "HyperText Markup Language",
+    "incorrect_answers": ["HighText Markdown Language", "Hyper Transfer Markup Language", "Hyper Tool Markup Language"]
+  },
+  {
+    "question": "Which symbol is used for comments in JavaScript?",
+    "correct_answer": "//",
+    "incorrect_answers": ["<!-- -->", "#", "/*# */"]
+  },
+  {
+    "question": "Which company developed JavaScript?",
+    "correct_answer": "Netscape",
+    "incorrect_answers": ["Microsoft", "Google", "Oracle"]
+  },
+  {
+    "question": "What is the default port for HTTP?",
+    "correct_answer": "80",
+    "incorrect_answers": ["21", "443", "8080"]
+  },
+  {
+    "question": "What is the default port for HTTPS?",
+    "correct_answer": "443",
+    "incorrect_answers": ["80", "22", "3306"]
+  },
+  {
+    "question": "Which Git command downloads changes from a remote repository?",
+    "correct_answer": "git pull",
+    "incorrect_answers": ["git push", "git add", "git merge"]
+  },
+  {
+    "question": "Which HTML tag creates a hyperlink?",
+    "correct_answer": "<a>",
+    "incorrect_answers": ["<link>", "<href>", "<url>"]
+  },
+  {
+    "question": "Which CSS property changes text color?",
+    "correct_answer": "color",
+    "incorrect_answers": ["font-color", "text-style", "background-color"]
+  },
+  {
+    "question": "Which keyword declares a constant in JavaScript?",
+    "correct_answer": "const",
+    "incorrect_answers": ["var", "let", "static"]
+  },
+  {
+    "question": "Which method converts a JSON string into a JavaScript object?",
+    "correct_answer": "JSON.parse()",
+    "incorrect_answers": ["JSON.stringify()", "JSON.convert()", "JSON.object()"]
+  },
+  {
+    "question": "Which method converts a JavaScript object into a JSON string?",
+    "correct_answer": "JSON.stringify()",
+    "incorrect_answers": ["JSON.parse()", "JSON.encode()", "JSON.toObject()"]
+  },
+  {
+    "question": "Which operator is used for strict equality in JavaScript?",
+    "correct_answer": "===",
+    "incorrect_answers": ["==", "=", "!=="]
+  },
+  {
+    "question": "Which HTML element is used for the largest heading?",
+    "correct_answer": "<h1>",
+    "incorrect_answers": ["<heading>", "<head>", "<h6>"]
+  },
+  {
+    "question": "Which CSS property controls the size of text?",
+    "correct_answer": "font-size",
+    "incorrect_answers": ["text-size", "font-style", "text-scale"]
+  },
+  {
+    "question": "What does DOM stand for?",
+    "correct_answer": "Document Object Model",
+    "incorrect_answers": ["Data Object Management", "Document Orientation Mode", "Digital Object Model"]
+  },
+  {
+    "question": "Which Git command creates a copy of a remote repository locally?",
+    "correct_answer": "git clone",
+    "incorrect_answers": ["git fork", "git pull", "git copy"]
+  },
+  {
+    "question": "Which JavaScript keyword is used to define a function?",
+    "correct_answer": "function",
+    "incorrect_answers": ["func", "define", "method"]
+  },
+  {
+    "question": "Which HTML tag is used to display an image?",
+    "correct_answer": "<img>",
+    "incorrect_answers": ["<image>", "<picture>", "<src>"]
+  },
+  {
+    "question": "Which CSS property changes the background color?",
+    "correct_answer": "background-color",
+    "incorrect_answers": ["bg-color", "color", "background-style"]
+  },
+  {
+    "question": "Which JavaScript method writes to the browser console?",
+    "correct_answer": "console.log()",
+    "incorrect_answers": ["print()", "echo()", "write()"]
+  },
+  {
+    "question": "Which protocol is used to securely transfer web pages?",
+    "correct_answer": "HTTPS",
+    "incorrect_answers": ["HTTP", "FTP", "SMTP"]
+  },
+  {
+    "question": "What does API stand for?",
+    "correct_answer": "Application Programming Interface",
+    "incorrect_answers": ["Application Program Internet", "Advanced Programming Integration", "Automated Program Interface"]
+  },
+  {
+    "question": "Which Git command stages files for commit?",
+    "correct_answer": "git add",
+    "incorrect_answers": ["git stage", "git commit", "git push"]
+  },
+  {
+    "question": "Which HTML tag defines a paragraph?",
+    "correct_answer": "<p>",
+    "incorrect_answers": ["<para>", "<text>", "<paragraph>"]
+  },
+  {
+    "question": "Which CSS property is used to make text bold?",
+    "correct_answer": "font-weight",
+    "incorrect_answers": ["text-weight", "font-style", "text-bold"]
+  },
+  {
+    "question": "Which JavaScript loop runs at least once?",
+    "correct_answer": "do...while",
+    "incorrect_answers": ["for", "while", "foreach"]
+  },
+  {
+    "question": "Which keyword is used to import a module in modern JavaScript?",
+    "correct_answer": "import",
+    "incorrect_answers": ["require", "include", "using"]
+  },
+  {
+    "question": "Which HTML attribute specifies an image source?",
+    "correct_answer": "src",
+    "incorrect_answers": ["href", "alt", "link"]
+  },
+  {
+    "question": "What does SQL stand for?",
+    "correct_answer": "Structured Query Language",
+    "incorrect_answers": ["Simple Query Language", "System Query Logic", "Structured Question Language"]
+  },
+  {
+    "question": "Which database command retrieves data?",
+    "correct_answer": "SELECT",
+    "incorrect_answers": ["GET", "FETCH", "SHOW"]
+  },
+  {
+    "question": "Which JavaScript data type represents true or false values?",
+    "correct_answer": "Boolean",
+    "incorrect_answers": ["String", "Number", "Object"]
+  },
+  {
+    "question": "Which CSS layout module is designed for one-dimensional layouts?",
+    "correct_answer": "Flexbox",
+    "incorrect_answers": ["Grid", "Float", "Position"]
+  },
+  {
+    "question": "Which HTML tag is used to create an unordered list?",
+    "correct_answer": "<ul>",
+    "incorrect_answers": ["<ol>", "<list>", "<li>"]
+  },
+  {
+    "question": "Which Git command records staged changes in the repository?",
+    "correct_answer": "git commit",
+    "incorrect_answers": ["git save", "git push", "git add"]
+  },
+  {
+    "question": "Which JavaScript method adds an element to the end of an array?",
+    "correct_answer": "push()",
+    "incorrect_answers": ["pop()", "shift()", "concat()"]
+  },
+  {
+    "question": "Which HTTP method is commonly used to retrieve data from a server?",
+    "correct_answer": "GET",
+    "incorrect_answers": ["POST", "PUT", "DELETE"]
+  },
+  {
+    "question": "Which CSS property controls the spacing inside an element's border?",
+    "correct_answer": "padding",
+    "incorrect_answers": ["margin", "border-spacing", "gap"]
+  },
+  {
+    "question": "Which JavaScript framework was developed by Facebook?",
+    "correct_answer": "React",
+    "incorrect_answers": ["Angular", "Vue", "Svelte"]
+  },
+  {
+    "question": "Which command checks the current Git repository status?",
+    "correct_answer": "git status",
+    "incorrect_answers": ["git log", "git info", "git check"]
+  },
+  {
+    "question": "Which HTML tag is used to create a line break?",
+    "correct_answer": "<br>",
+    "incorrect_answers": ["<break>", "<lb>", "<newline>"]
+  }
+]

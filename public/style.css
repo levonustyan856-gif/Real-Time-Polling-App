@@ -1,0 +1,363 @@
+/* ═══════════════════════════════════════════════════════
+   GLOBAL STYLES & RESET
+   ═══════════════════════════════════════════════════════ */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e1b4b, #311042);
+    color: #f8fafc;
+    min-height: 100vh;
+    padding: 30px 20px;
+    line-height: 1.5;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    background: linear-gradient(to right, #38bdf8, #c084fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+h2 {
+    font-size: 1.4rem;
+    color: #f1f5f9;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* ═══════════════════════════════════════════════════════
+   AUTH SCREEN (Login / Signup)
+   ═══════════════════════════════════════════════════════ */
+#authScreen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.auth-card {
+    background: rgba(30, 41, 59, 0.7);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 40px 30px;
+    width: 100%;
+    max-width: 380px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+.auth-card h2 {
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+    color: #f1f5f9;
+}
+
+.auth-message {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.auth-toggle {
+    margin-top: 20px;
+    font-size: 0.85rem;
+    color: #94a3b8;
+}
+
+.auth-toggle span {
+    color: #38bdf8;
+    cursor: pointer;
+    text-decoration: underline;
+    transition: color 0.2s;
+}
+
+.auth-toggle span:hover {
+    color: #7dd3fc;
+}
+
+/* ═══════════════════════════════════════════════════════
+   LAYOUT DESIGN PANELS
+   ═══════════════════════════════════════════════════════ */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    align-items: flex-start;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.left-column,
+.right-column {
+    flex: 1 1 450px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.username-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto 25px auto;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 12px 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+#loggedInLabel {
+    font-weight: 600;
+    color: #e2e8f0;
+}
+
+/* ═══════════════════════════════════════════════════════
+   GLASSMORPHISM BOX BLOCKS
+   ═══════════════════════════════════════════════════════ */
+.poll-box {
+    background: rgba(30, 41, 59, 0.45);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s;
+}
+
+.poll-box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+/* ═══════════════════════════════════════════════════════
+   INPUT DECORATIONS
+   ═══════════════════════════════════════════════════════ */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px 16px;
+    margin: 10px 0;
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    color: #fff;
+    font-size: 0.95rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    outline: none;
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.25);
+}
+
+#optionsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-bottom: 12px;
+}
+
+/* ═══════════════════════════════════════════════════════
+   PREMIUM BUTTON SYSTEM
+   ═══════════════════════════════════════════════════════ */
+button {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#authSubmitBtn, 
+#create_Poll,
+#voteButton {
+    background: linear-gradient(135deg, #0ea5e9, #2563eb);
+    color: white;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+#authSubmitBtn:hover, 
+#create_Poll:hover,
+#voteButton:hover {
+    background: linear-gradient(135deg, #38bdf8, #3b82f6);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.4);
+}
+
+#addOption {
+    background: rgba(255, 255, 255, 0.08);
+    color: #f1f5f9;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#addOption:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+#removeOption {
+    background: rgba(239, 68, 68, 0.15);
+    color: #fca5a5;
+    border: 1px solid rgba(239, 68, 68, 0.25);
+}
+
+#removeOption:hover {
+    background: rgba(239, 68, 68, 0.3);
+    color: #ffffff;
+}
+
+#autoFillTriviaBtn {
+    background: linear-gradient(135deg, #d946ef, #8b5cf6);
+    color: white;
+    box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
+    margin-top: 15px;
+}
+
+#autoFillTriviaBtn:hover:not(:disabled) {
+    background: linear-gradient(135deg, #f472b6, #a78bfa);
+    transform: translateY(-1px);
+}
+
+#logoutBtn,
+#toggleUserVotes {
+    width: auto;
+    padding: 6px 14px;
+    font-size: 0.85rem;
+    background: rgba(239, 68, 68, 0.2);
+    color: #fca5a5;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+#logoutBtn:hover {
+    background: #ef4444;
+    color: white;
+}
+
+#toggleUserVotes {
+    background: rgba(255, 255, 255, 0.05);
+    color: #cbd5e1;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#toggleUserVotes:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+/* ═══════════════════════════════════════════════════════
+   VOTING ROW SELECTORS
+   ═══════════════════════════════════════════════════════ */
+#pollQuestionDisplay {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #f1f5f9;
+    border-left: 4px solid #38bdf8;
+    padding-left: 12px;
+}
+
+#pollOptions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+#pollOptions label {
+    display: flex;
+    align-items: center;
+    background: rgba(15, 23, 42, 0.4);
+    padding: 14px 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: background 0.2s, border-color 0.2s;
+}
+
+#pollOptions label:hover {
+    background: rgba(15, 23, 42, 0.7);
+    border-color: rgba(56, 189, 248, 0.3);
+}
+
+#pollOptions input[type="radio"] {
+    margin-right: 12px;
+    accent-color: #38bdf8;
+    transform: scale(1.1);
+}
+
+/* ═══════════════════════════════════════════════════════
+   RESULTS LAYOUT PANEL
+   ═══════════════════════════════════════════════════════ */
+.text_box {
+    max-width: 1100px;
+    margin: 25px auto 0 auto;
+    background: rgba(15, 23, 42, 0.4);
+    border-radius: 15px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.text_box h3 {
+    margin-bottom: 12px;
+    color: #38bdf8;
+    font-size: 1.1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 8px;
+}
+
+.text_box p {
+    font-size: 0.95rem;
+    padding: 4px 0;
+    color: #cbd5e1;
+}
+
+#userVotes {
+    max-height: 200px;
+    overflow-y: auto;
+    margin-top: 10px;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    font-size: 0.85rem;
+}
+
+#userVotes p {
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+    color: #94a3b8;
+}
+
+.error {
+    color: #f87171;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    text-align: left;
+}

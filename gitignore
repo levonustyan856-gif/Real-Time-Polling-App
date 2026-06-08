@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# VS Code
+.vscode/
+
+# User data (optional: remove this line if you want to include example data)
+user.json
+
+# Logs
+npm-debug.log*
+*.log
+
+# Environment variables
+.env
